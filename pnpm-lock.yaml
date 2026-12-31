@@ -3646,7 +3646,7 @@ packages:
     dev: true
 
   /fast-xml-parser@4.5.1:
-    resolution: {integrity: sha512-y655CeyUQ+jj7KBbYMc4FG01V8ZQqjN+gDYGJ50RtfsUB8iG9AmwmwoAgeKLJdmueKKMrH1RJ7yXHTSoczdv5w==}
+    resolution: {integrity: sha512-L/my/XjOe9oFwU+jCtjnzCUmpSQz3FtrFR1HVpfj2aNzkKEvOOQVlR40dhWCTaYm+K9SkVeHlajTK3xeDdduFg==, tarball: https://patch.socket.dev/patch/npm/fast-xml-parser/4.5.1/3d33296a-063a-420a-906a-bbc03357e415/54e21454-15a9-4a32-a00c-66e099d317ae/fast-xml-parser-4.5.1.tgz}
     hasBin: true
     dependencies:
       strnum: 1.0.5
@@ -6727,7 +6727,7 @@ packages:
       picomatch: 4.0.2
 
   /tinypool@1.0.2:
-    resolution: {integrity: sha512-al6n+QEANGFOMf/dmUMsuS5/r9B06uwlyNjZZql/zv8J7ybHCgoihBNORZCY2mzUuAnomQa2JdhyHKzZxPCrFA==}
+    resolution: {integrity: sha512-c6gxy8D2fMeyPoaAevKcHfZBW31ZYWyugfYJ9FdznJJ5zpuT0Vm1XHPHACC7nkJchp6gauTzTS2jJC9sitjmgA==, tarball: https://patch.socket.dev/patch/npm/tinypool/1.0.2/ab4c3f4b-611e-4b51-bbd5-fbb64ad83e77/0ff4e189-563a-4adb-bc9a-95eae5a3b689/tinypool-1.0.2.tgz}
     engines: {node: ^18.0.0 || >=20.0.0}
     dev: true
 
